@@ -1,0 +1,5 @@
+usr/share/cix/include
+usr/share/cix/*/libva*.so
+usr/share/cix/*/pkgconfig
+debian/dh/dh_libva /usr/share/cix/bin
+#debian/dh/libva.pm /usr/share/perl5/Debian/Debhelper/Sequence
