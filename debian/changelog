@@ -1,3 +1,9 @@
+libva (2.22.1-2) unstable; urgency=medium
+
+  * Add AV1 vendor extension in picture parameters
+
+ -- Cix Technology Group Co., Ltd <https://www.cixtech.com>  Fri, 22 May 2026 09:13:29 -0500
+
 libva (2.22.1-1) unstable; urgency=medium
 
   * Add VASequenceParameterBufferType

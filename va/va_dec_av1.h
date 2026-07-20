@@ -233,6 +233,31 @@ typedef struct _VAWarpedMotionParamsAV1 {
 
 } VAWarpedMotionParamsAV1;
 
+/** Vendor picture extension magic (LE fourCC 'CVB1'); zero = legacy padding only. */
+#define VA_DEC_PIC_PARAM_AV1_EXT_MAGIC_BUFFER 0x31425643U
+
+/** 32-byte overlay on former \c va_reserved[VA_PADDING_MEDIUM] (\c av1_seq). Packed so \c void* fits. */
+#pragma pack(push, 1)
+typedef struct _VADecPictureParameterBufferAV1Ext {
+    uint32_t magic;
+    union {
+        struct {
+            void *buffer_address;
+            uint32_t buffer_size;
+            uint8_t refresh_frame_flags;
+            uint8_t tile_size_bytes;
+        } buffer;
+        uint8_t raw[28];
+    } u;
+} VADecPictureParameterBufferAV1Ext;
+#pragma pack(pop)
+
+#if defined(__cplusplus)
+static_assert(sizeof(VADecPictureParameterBufferAV1Ext) == VA_PADDING_MEDIUM * sizeof(uint32_t), "");
+#elif defined(__STDC_VERSION__) && __STDC_VERSION__ >= 201112L
+_Static_assert(sizeof(VADecPictureParameterBufferAV1Ext) == VA_PADDING_MEDIUM * sizeof(uint32_t), "");
+#endif
+
 /**
  * \brief AV1 Decoding Picture Parameter Buffer Structure
  *
@@ -623,10 +648,20 @@ typedef struct  _VADecPictureParameterBufferAV1 {
 
     /**@}*/
 
-    /** \brief Reserved bytes for future use, must be zero */
-    uint32_t                va_reserved[VA_PADDING_MEDIUM];
+    /** \brief Same 32 bytes as \c va_reserved[VA_PADDING_MEDIUM]; see \c VADecPictureParameterBufferAV1Ext. */
+    union {
+        VADecPictureParameterBufferAV1Ext seq_param_ext;
+        uint32_t va_reserved[VA_PADDING_MEDIUM];
+    } av1_seq;
 } VADecPictureParameterBufferAV1;
 
+/** Extension payload when \a magic is \ref VA_DEC_PIC_PARAM_AV1_EXT_MAGIC_BUFFER; else NULL. */
+static inline const VADecPictureParameterBufferAV1Ext *va_get_dec_picture_parameter_buffer_av1_ext_buffer(
+    const VADecPictureParameterBufferAV1 *pic)
+{
+    return (pic && pic->av1_seq.seq_param_ext.magic == VA_DEC_PIC_PARAM_AV1_EXT_MAGIC_BUFFER)
+        ? &pic->av1_seq.seq_param_ext : NULL;
+}
 
 /**
  * \brief AV1 Slice Parameter Buffer Structure
