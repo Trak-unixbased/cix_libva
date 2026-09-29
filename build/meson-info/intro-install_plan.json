@@ -1,0 +1,203 @@
+{
+  "targets": {
+    "/home/olivetrees/git/cix_libva/build/va/libva.so.2.2201.0": {
+      "destination": "{libdir_shared}/libva.so.2.2201.0",
+      "tag": "runtime",
+      "subproject": null,
+      "install_rpath": null,
+      "build_rpaths": []
+    },
+    "/home/olivetrees/git/cix_libva/build/va/libva-drm.so.2.2201.0": {
+      "destination": "{libdir_shared}/libva-drm.so.2.2201.0",
+      "tag": "runtime",
+      "subproject": null,
+      "install_rpath": null,
+      "build_rpaths": [
+        "$ORIGIN/"
+      ]
+    },
+    "/home/olivetrees/git/cix_libva/build/va/libva-wayland.so.2.2201.0": {
+      "destination": "{libdir_shared}/libva-wayland.so.2.2201.0",
+      "tag": "runtime",
+      "subproject": null,
+      "install_rpath": null,
+      "build_rpaths": [
+        "$ORIGIN/"
+      ]
+    }
+  },
+  "data": {
+    "/home/olivetrees/git/cix_libva/build/meson-private/libva.pc": {
+      "destination": "{libdir}/pkgconfig/libva.pc",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/build/meson-private/libva-drm.pc": {
+      "destination": "{libdir}/pkgconfig/libva-drm.pc",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/build/meson-private/libva-wayland.pc": {
+      "destination": "{libdir}/pkgconfig/libva-wayland.pc",
+      "tag": "devel",
+      "subproject": null
+    }
+  },
+  "headers": {
+    "/home/olivetrees/git/cix_libva/va/va.h": {
+      "destination": "{includedir}/va/va.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_backend.h": {
+      "destination": "{includedir}/va/va_backend.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_backend_prot.h": {
+      "destination": "{includedir}/va/va_backend_prot.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_backend_vpp.h": {
+      "destination": "{includedir}/va/va_backend_vpp.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_compat.h": {
+      "destination": "{includedir}/va/va_compat.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_dec_hevc.h": {
+      "destination": "{includedir}/va/va_dec_hevc.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_dec_jpeg.h": {
+      "destination": "{includedir}/va/va_dec_jpeg.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_dec_vp8.h": {
+      "destination": "{includedir}/va/va_dec_vp8.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_dec_vp9.h": {
+      "destination": "{includedir}/va/va_dec_vp9.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_dec_av1.h": {
+      "destination": "{includedir}/va/va_dec_av1.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_dec_vvc.h": {
+      "destination": "{includedir}/va/va_dec_vvc.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_drmcommon.h": {
+      "destination": "{includedir}/va/va_drmcommon.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_egl.h": {
+      "destination": "{includedir}/va/va_egl.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_enc_hevc.h": {
+      "destination": "{includedir}/va/va_enc_hevc.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_enc_h264.h": {
+      "destination": "{includedir}/va/va_enc_h264.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_enc_jpeg.h": {
+      "destination": "{includedir}/va/va_enc_jpeg.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_enc_vp8.h": {
+      "destination": "{includedir}/va/va_enc_vp8.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_fei.h": {
+      "destination": "{includedir}/va/va_fei.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_fei_h264.h": {
+      "destination": "{includedir}/va/va_fei_h264.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_fei_hevc.h": {
+      "destination": "{includedir}/va/va_fei_hevc.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_enc_mpeg2.h": {
+      "destination": "{includedir}/va/va_enc_mpeg2.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_enc_vp9.h": {
+      "destination": "{includedir}/va/va_enc_vp9.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_enc_av1.h": {
+      "destination": "{includedir}/va/va_enc_av1.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_str.h": {
+      "destination": "{includedir}/va/va_str.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_tpi.h": {
+      "destination": "{includedir}/va/va_tpi.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_prot.h": {
+      "destination": "{includedir}/va/va_prot.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/va_vpp.h": {
+      "destination": "{includedir}/va/va_vpp.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/build/va/va_version.h": {
+      "destination": "{includedir}/va/va_version.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/drm/va_drm.h": {
+      "destination": "{includedir}/va/va_drm.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/wayland/va_backend_wayland.h": {
+      "destination": "{includedir}/va/va_backend_wayland.h",
+      "tag": "devel",
+      "subproject": null
+    },
+    "/home/olivetrees/git/cix_libva/va/wayland/va_wayland.h": {
+      "destination": "{includedir}/va/va_wayland.h",
+      "tag": "devel",
+      "subproject": null
+    }
+  }
+}

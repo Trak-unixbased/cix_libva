@@ -1,0 +1,7 @@
+[options]
+with_x11 = no
+with_glx = no
+prefix = /opt/cix-libva
+
+[properties]
+

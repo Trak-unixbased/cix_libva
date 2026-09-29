@@ -1,0 +1,27 @@
+# ninja log v7
+8	16	1790536582111179667	va/linux-dmabuf-v1-client-protocol.c	bafa7282f38db2a6
+8	16	1790536582110179698	va/linux-dmabuf-v1-client-protocol.h	a5a6d2ed68334b07
+6	20	1790536582112179636	va/wayland-drm-client-protocol.c	bdd4d0f9e2928efd
+7	20	1790536582114573981	va/wayland-drm-client-protocol.h	e0ae546ed32c81b5
+11	83	1790536582108479001	va/va_backend_wayland.h	f0093f9e9adca764
+11	86	1790536582108079874	va/va_drm.h	5f401f7f64469bdb
+3	132	1790536582100180010	va/libva.so.2.2201.0.p/va_compat.c.o	ab8e735ebcc40b4f
+9	136	1790536582106997098	va/libva-drm.so.2.2201.0.p/drm_va_drm_auth.c.o	38ab23d0cd47d6c0
+20	160	1790536582117424332	va/libva-wayland.so.2.2201.0.p/meson-generated_.._wayland-drm-client-protocol.c.o	5e6df52da7dd45ca
+86	182	1790536582183079641	va/libva-wayland.so.2.2201.0.p/wayland_va_wayland_emgd.c.o	bc5173a8f12ca3ff
+10	192	1790536582107686406	va/libva-drm.so.2.2201.0.p/drm_va_drm_utils.c.o	f30e2d1dcc1fc9c2
+135	194	1790536582231175918	va/libva-wayland.so.2.2201.0.p/drm_va_drm_utils.c.o	4db7533e89bf5686
+21	229	1790536582119011732	va/libva-wayland.so.2.2201.0.p/wayland_va_wayland.c.o	3b852d46c60000fb
+21	230	1790536582118607705	va/libva-wayland.so.2.2201.0.p/meson-generated_.._linux-dmabuf-v1-client-protocol.c.o	248d98caab637901
+4	233	1790536582101952495	va/libva.so.2.2201.0.p/va_str.c.o	e0a08733fb69199f
+11	236	1790536582109088512	va/va_wayland.h	c4c152e357553a53
+9	317	1790536582106609550	va/libva-drm.so.2.2201.0.p/drm_va_drm.c.o	c6e8881308be8c79
+83	391	1790536582180177511	va/libva-wayland.so.2.2201.0.p/wayland_va_wayland_drm.c.o	115aa7e7dc4ec501
+24	412	1790536582120698339	va/libva-wayland.so.2.2201.0.p/wayland_va_wayland_linux_dmabuf.c.o	14070cf914d79091
+2	805	1790536582098180073	va/libva.so.2.2201.0.p/va.c.o	b04c79a736393056
+5	3126	1790536582102733631	va/libva.so.2.2201.0.p/va_trace.c.o	2492b6d1f23c2043
+3127	3193	1790536585223082458	va/libva.so.2.2201.0	3910c2b5a7b6f7b8
+3193	3397	1790536585472583144	va/libva.so.2.2201.0.p/libva.so.2.2201.0.symbols	784ded1eb6d8cedf
+3398	3425	1790536585494073993	va/libva-wayland.so.2.2201.0	d6650d84c3ff521e
+3397	3427	1790536585493074024	va/libva-drm.so.2.2201.0	905bbb8d0c5ac50f
+2	362	1790536585555072088	meson-internal__install	2879cf14150f0d10

@@ -1,0 +1,32 @@
+The Meson build system
+Version: 1.10.1
+Source dir: /home/olivetrees/git/cix_libva
+Build dir: /home/olivetrees/git/cix_libva/build
+Build type: native build
+Project name: libva
+Project version: 2.22.1
+C compiler for the host machine: /usr/bin/ccache cc (gcc 15.2.0 "cc (Ubuntu 15.2.0-16ubuntu1) 15.2.0")
+C linker for the host machine: cc ld.bfd 2.46
+Host machine cpu family: aarch64
+Host machine cpu: aarch64
+Library dl found: YES
+Found pkg-config: YES (/usr/bin/pkg-config) 2.5.1
+Run-time dependency libdrm found: YES 2.4.131
+Run-time dependency wayland-client found: YES 1.24.0
+Build-time dependency wayland-scanner found: YES 1.24.0
+Program /usr/bin/wayland-scanner found: YES (/usr/bin/wayland-scanner)
+Checking for function "secure_getenv" : YES 
+Configuring va_version.h using configuration
+Checking if "-Wl,--version-script" links: YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 2.5.1
+Program doxygen found: YES (/usr/bin/doxygen)
+Build targets in project: 10
+
+libva 2.22.1
+
+  User defined options
+    prefix  : /opt/cix-libva
+    with_glx: no
+    with_x11: no
+
+Found ninja-1.13.2 at /usr/bin/ninja

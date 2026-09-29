@@ -1,0 +1,8 @@
+debian/tmp/usr/share/cix/include
+debian/tmp/usr/share/cix/lib/libva-drm.so
+debian/tmp/usr/share/cix/lib/libva-glx.so
+debian/tmp/usr/share/cix/lib/libva-wayland.so
+debian/tmp/usr/share/cix/lib/libva-x11.so
+debian/tmp/usr/share/cix/lib/libva.so
+debian/tmp/usr/share/cix/lib/pkgconfig
+./debian/dh/dh_libva

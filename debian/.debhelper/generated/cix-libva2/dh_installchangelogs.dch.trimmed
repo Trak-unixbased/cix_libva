@@ -1,0 +1,61 @@
+libva (2.22.0-3) unstable; urgency=medium
+
+  * Team upload
+  * Opt into LTO (Closes: #1015530)
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Wed, 19 Feb 2025 09:13:29 -0500
+
+libva (2.22.0-2) unstable; urgency=medium
+
+  * Team upload
+  * Enable all hardening flags
+  * debian/gbp.conf: remove unnecessary option
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Mon, 10 Feb 2025 16:57:01 -0500
+
+libva (2.22.0-1) unstable; urgency=medium
+
+  * New upstream version 2.22.0
+  * debian/control: Add new driver ABI
+
+ -- Sebastian Ramacher <sramacher@debian.org>  Thu, 04 Jul 2024 19:49:12 +0200
+
+libva (2.21.0-1) unstable; urgency=medium
+
+  * New upstream version 2.21.0
+  * debian/control:
+    - Bump Standards-Version
+    - Add new driver ABI
+  * debian/libva2.symbols: Add new symbols
+
+ -- Sebastian Ramacher <sramacher@debian.org>  Sun, 05 May 2024 19:00:10 +0200
+
+libva (2.20.0-2) unstable; urgency=medium
+
+  * debian/rules: Fix meson flag
+
+ -- Sebastian Ramacher <sramacher@debian.org>  Sun, 17 Sep 2023 12:45:11 +0200
+
+libva (2.20.0-1) unstable; urgency=medium
+
+  * New upstream version 2.20.0
+  * debian/control:
+    - Add new driver ABI
+    - Switch pkg-config to pkgconf
+    - Remove unnecessary alternative BD
+  * debian/: Build with meson
+
+ -- Sebastian Ramacher <sramacher@debian.org>  Sun, 17 Sep 2023 10:54:47 +0200
+
+libva (2.19.0-1) unstable; urgency=medium
+
+  * New upstream version 2.19.0
+  * debian/control:
+    - Update Homepage (Closes: #1037332)
+    - Add new driver ABI
+    - Remove unused driver ABI versions
+
+ -- Sebastian Ramacher <sramacher@debian.org>  Tue, 11 Jul 2023 11:31:47 +0200
+
+# Older entries have been removed from this changelog.
+# To read the complete changelog use `apt changelog cix-libva2`.

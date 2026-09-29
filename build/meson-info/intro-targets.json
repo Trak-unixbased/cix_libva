@@ -1,0 +1,454 @@
+[
+  {
+    "name": "va",
+    "id": "198dea3@@va@sha",
+    "type": "shared library",
+    "defined_in": "/home/olivetrees/git/cix_libva/va/meson.build",
+    "filename": [
+      "/home/olivetrees/git/cix_libva/build/va/libva.so.2.2201.0"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "c",
+        "machine": "host",
+        "compiler": [
+          "/usr/bin/ccache",
+          "cc"
+        ],
+        "parameters": [
+          "-I/home/olivetrees/git/cix_libva/build/va/libva.so.2.2201.0.p",
+          "-I/home/olivetrees/git/cix_libva/build/va",
+          "-I/home/olivetrees/git/cix_libva/va",
+          "-I/home/olivetrees/git/cix_libva/build",
+          "-I/home/olivetrees/git/cix_libva",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-O2",
+          "-g",
+          "-DHAVE_SECURE_GETENV",
+          "-fPIC",
+          "-DSYSCONFDIR=\"/opt/cix-libva/etc\"",
+          "-DVA_DRIVERS_PATH=\"/opt/cix-libva/lib/aarch64-linux-gnu/dri\""
+        ],
+        "sources": [
+          "/home/olivetrees/git/cix_libva/va/va.c",
+          "/home/olivetrees/git/cix_libva/va/va_compat.c",
+          "/home/olivetrees/git/cix_libva/va/va_str.c",
+          "/home/olivetrees/git/cix_libva/va/va_trace.c"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "cc"
+        ],
+        "parameters": [
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-shared",
+          "-fPIC",
+          "-Wl,-soname,libva.so.2",
+          "-Wl,-version-script,/home/olivetrees/git/cix_libva/va/libva.syms",
+          "-ldl"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [
+      "dl"
+    ],
+    "depends": [],
+    "vs_module_defs": "va/libva.def",
+    "installed": true,
+    "install_filename": [
+      "/opt/cix-libva/lib/aarch64-linux-gnu/libva.so.2.2201.0",
+      "/opt/cix-libva/lib/aarch64-linux-gnu/libva.so.2",
+      "/opt/cix-libva/lib/aarch64-linux-gnu/libva.so"
+    ]
+  },
+  {
+    "name": "va-drm",
+    "id": "198dea3@@va-drm@sha",
+    "type": "shared library",
+    "defined_in": "/home/olivetrees/git/cix_libva/va/meson.build",
+    "filename": [
+      "/home/olivetrees/git/cix_libva/build/va/libva-drm.so.2.2201.0"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "c",
+        "machine": "host",
+        "compiler": [
+          "/usr/bin/ccache",
+          "cc"
+        ],
+        "parameters": [
+          "-I/home/olivetrees/git/cix_libva/build/va/libva-drm.so.2.2201.0.p",
+          "-I/home/olivetrees/git/cix_libva/build/va",
+          "-I/home/olivetrees/git/cix_libva/va",
+          "-I/home/olivetrees/git/cix_libva/build",
+          "-I/home/olivetrees/git/cix_libva",
+          "-I/usr/include/libdrm",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-O2",
+          "-g",
+          "-DHAVE_SECURE_GETENV",
+          "-fPIC"
+        ],
+        "sources": [
+          "/home/olivetrees/git/cix_libva/va/drm/va_drm.c",
+          "/home/olivetrees/git/cix_libva/va/drm/va_drm_auth.c",
+          "/home/olivetrees/git/cix_libva/va/drm/va_drm_utils.c"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "cc"
+        ],
+        "parameters": [
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-shared",
+          "-fPIC",
+          "-Wl,-soname,libva-drm.so.2",
+          "-Wl,-rpath,$ORIGIN/",
+          "-Wl,--start-group",
+          "-Wl,--start-group",
+          "va/libva.so.2.2201.0",
+          "/usr/lib/aarch64-linux-gnu/libdrm.so",
+          "-ldl",
+          "-Wl,--end-group",
+          "-Wl,--end-group"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [
+      "libdrm",
+      "dl"
+    ],
+    "depends": [],
+    "installed": true,
+    "install_filename": [
+      "/opt/cix-libva/lib/aarch64-linux-gnu/libva-drm.so.2.2201.0",
+      "/opt/cix-libva/lib/aarch64-linux-gnu/libva-drm.so.2",
+      "/opt/cix-libva/lib/aarch64-linux-gnu/libva-drm.so"
+    ]
+  },
+  {
+    "name": "wayland-drm-client-protocol.c",
+    "id": "198dea3@@wayland-drm-client-protocol.c@cus",
+    "type": "custom",
+    "defined_in": "/home/olivetrees/git/cix_libva/va/meson.build",
+    "filename": [
+      "/home/olivetrees/git/cix_libva/build/va/wayland-drm-client-protocol.c"
+    ],
+    "build_by_default": false,
+    "target_sources": [
+      {
+        "language": "unknown",
+        "compiler": [
+          "/usr/bin/wayland-scanner",
+          "private-code",
+          "@INPUT@",
+          "@OUTPUT@"
+        ],
+        "parameters": [],
+        "sources": [
+          "/home/olivetrees/git/cix_libva/va/wayland/wayland-drm.xml"
+        ],
+        "generated_sources": []
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "wayland-drm-client-protocol.h",
+    "id": "198dea3@@wayland-drm-client-protocol.h@cus",
+    "type": "custom",
+    "defined_in": "/home/olivetrees/git/cix_libva/va/meson.build",
+    "filename": [
+      "/home/olivetrees/git/cix_libva/build/va/wayland-drm-client-protocol.h"
+    ],
+    "build_by_default": false,
+    "target_sources": [
+      {
+        "language": "unknown",
+        "compiler": [
+          "/usr/bin/wayland-scanner",
+          "client-header",
+          "@INPUT@",
+          "@OUTPUT@"
+        ],
+        "parameters": [],
+        "sources": [
+          "/home/olivetrees/git/cix_libva/va/wayland/wayland-drm.xml"
+        ],
+        "generated_sources": []
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "linux-dmabuf-v1-client-protocol.c",
+    "id": "198dea3@@linux-dmabuf-v1-client-protocol.c@cus",
+    "type": "custom",
+    "defined_in": "/home/olivetrees/git/cix_libva/va/meson.build",
+    "filename": [
+      "/home/olivetrees/git/cix_libva/build/va/linux-dmabuf-v1-client-protocol.c"
+    ],
+    "build_by_default": false,
+    "target_sources": [
+      {
+        "language": "unknown",
+        "compiler": [
+          "/usr/bin/wayland-scanner",
+          "private-code",
+          "@INPUT@",
+          "@OUTPUT@"
+        ],
+        "parameters": [],
+        "sources": [
+          "/home/olivetrees/git/cix_libva/va/wayland/linux-dmabuf-v1.xml"
+        ],
+        "generated_sources": []
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "linux-dmabuf-v1-client-protocol.h",
+    "id": "198dea3@@linux-dmabuf-v1-client-protocol.h@cus",
+    "type": "custom",
+    "defined_in": "/home/olivetrees/git/cix_libva/va/meson.build",
+    "filename": [
+      "/home/olivetrees/git/cix_libva/build/va/linux-dmabuf-v1-client-protocol.h"
+    ],
+    "build_by_default": false,
+    "target_sources": [
+      {
+        "language": "unknown",
+        "compiler": [
+          "/usr/bin/wayland-scanner",
+          "client-header",
+          "@INPUT@",
+          "@OUTPUT@"
+        ],
+        "parameters": [],
+        "sources": [
+          "/home/olivetrees/git/cix_libva/va/wayland/linux-dmabuf-v1.xml"
+        ],
+        "generated_sources": []
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "va-wayland",
+    "id": "198dea3@@va-wayland@sha",
+    "type": "shared library",
+    "defined_in": "/home/olivetrees/git/cix_libva/va/meson.build",
+    "filename": [
+      "/home/olivetrees/git/cix_libva/build/va/libva-wayland.so.2.2201.0"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "c",
+        "machine": "host",
+        "compiler": [
+          "/usr/bin/ccache",
+          "cc"
+        ],
+        "parameters": [
+          "-I/home/olivetrees/git/cix_libva/build/va/libva-wayland.so.2.2201.0.p",
+          "-I/home/olivetrees/git/cix_libva/build/va",
+          "-I/home/olivetrees/git/cix_libva/va",
+          "-I/home/olivetrees/git/cix_libva/build",
+          "-I/home/olivetrees/git/cix_libva",
+          "-I/usr/include/libdrm",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-O2",
+          "-g",
+          "-DHAVE_SECURE_GETENV",
+          "-fPIC"
+        ],
+        "sources": [
+          "/home/olivetrees/git/cix_libva/va/wayland/va_wayland.c",
+          "/home/olivetrees/git/cix_libva/va/wayland/va_wayland_linux_dmabuf.c",
+          "/home/olivetrees/git/cix_libva/va/wayland/va_wayland_drm.c",
+          "/home/olivetrees/git/cix_libva/va/wayland/va_wayland_emgd.c",
+          "/home/olivetrees/git/cix_libva/va/drm/va_drm_utils.c"
+        ],
+        "generated_sources": [
+          "/home/olivetrees/git/cix_libva/build/va/wayland-drm-client-protocol.c",
+          "/home/olivetrees/git/cix_libva/build/va/linux-dmabuf-v1-client-protocol.c"
+        ],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "cc"
+        ],
+        "parameters": [
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-shared",
+          "-fPIC",
+          "-Wl,-soname,libva-wayland.so.2",
+          "-Wl,-rpath,$ORIGIN/",
+          "-Wl,--start-group",
+          "-Wl,--start-group",
+          "va/libva.so.2.2201.0",
+          "/usr/lib/aarch64-linux-gnu/libdrm.so",
+          "/usr/lib/aarch64-linux-gnu/libwayland-client.so",
+          "-lm",
+          "-ldl",
+          "-Wl,--end-group",
+          "-Wl,--end-group"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [
+      "libdrm",
+      "wayland-client",
+      "dl"
+    ],
+    "depends": [],
+    "installed": true,
+    "install_filename": [
+      "/opt/cix-libva/lib/aarch64-linux-gnu/libva-wayland.so.2.2201.0",
+      "/opt/cix-libva/lib/aarch64-linux-gnu/libva-wayland.so.2",
+      "/opt/cix-libva/lib/aarch64-linux-gnu/libva-wayland.so"
+    ]
+  },
+  {
+    "name": "va_drm.h",
+    "id": "198dea3@@va_drm.h@cus",
+    "type": "custom",
+    "defined_in": "/home/olivetrees/git/cix_libva/va/meson.build",
+    "filename": [
+      "/home/olivetrees/git/cix_libva/build/va/va_drm.h"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "unknown",
+        "compiler": [
+          "/usr/bin/meson",
+          "--internal",
+          "copy",
+          "@INPUT@",
+          "@OUTPUT@"
+        ],
+        "parameters": [],
+        "sources": [
+          "/home/olivetrees/git/cix_libva/va/drm/va_drm.h"
+        ],
+        "generated_sources": []
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "va_backend_wayland.h",
+    "id": "198dea3@@va_backend_wayland.h@cus",
+    "type": "custom",
+    "defined_in": "/home/olivetrees/git/cix_libva/va/meson.build",
+    "filename": [
+      "/home/olivetrees/git/cix_libva/build/va/va_backend_wayland.h"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "unknown",
+        "compiler": [
+          "/usr/bin/meson",
+          "--internal",
+          "copy",
+          "@INPUT@",
+          "@OUTPUT@"
+        ],
+        "parameters": [],
+        "sources": [
+          "/home/olivetrees/git/cix_libva/va/wayland/va_backend_wayland.h"
+        ],
+        "generated_sources": []
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "va_wayland.h",
+    "id": "198dea3@@va_wayland.h@cus",
+    "type": "custom",
+    "defined_in": "/home/olivetrees/git/cix_libva/va/meson.build",
+    "filename": [
+      "/home/olivetrees/git/cix_libva/build/va/va_wayland.h"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "unknown",
+        "compiler": [
+          "/usr/bin/meson",
+          "--internal",
+          "copy",
+          "@INPUT@",
+          "@OUTPUT@"
+        ],
+        "parameters": [],
+        "sources": [
+          "/home/olivetrees/git/cix_libva/va/wayland/va_wayland.h"
+        ],
+        "generated_sources": []
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [],
+    "depends": [],
+    "installed": false
+  }
+]

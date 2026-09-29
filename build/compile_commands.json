@@ -1,0 +1,86 @@
+[
+  {
+    "directory": "/home/olivetrees/git/cix_libva/build",
+    "command": "/usr/bin/ccache cc -Iva/libva.so.2.2201.0.p -Iva -I../va -I. -I.. -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -O2 -g -DHAVE_SECURE_GETENV -fPIC '-DSYSCONFDIR=\"/opt/cix-libva/etc\"' '-DVA_DRIVERS_PATH=\"/opt/cix-libva/lib/aarch64-linux-gnu/dri\"' -MD -MQ va/libva.so.2.2201.0.p/va.c.o -MF va/libva.so.2.2201.0.p/va.c.o.d -o va/libva.so.2.2201.0.p/va.c.o -c ../va/va.c",
+    "file": "../va/va.c",
+    "output": "va/libva.so.2.2201.0.p/va.c.o"
+  },
+  {
+    "directory": "/home/olivetrees/git/cix_libva/build",
+    "command": "/usr/bin/ccache cc -Iva/libva.so.2.2201.0.p -Iva -I../va -I. -I.. -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -O2 -g -DHAVE_SECURE_GETENV -fPIC '-DSYSCONFDIR=\"/opt/cix-libva/etc\"' '-DVA_DRIVERS_PATH=\"/opt/cix-libva/lib/aarch64-linux-gnu/dri\"' -MD -MQ va/libva.so.2.2201.0.p/va_compat.c.o -MF va/libva.so.2.2201.0.p/va_compat.c.o.d -o va/libva.so.2.2201.0.p/va_compat.c.o -c ../va/va_compat.c",
+    "file": "../va/va_compat.c",
+    "output": "va/libva.so.2.2201.0.p/va_compat.c.o"
+  },
+  {
+    "directory": "/home/olivetrees/git/cix_libva/build",
+    "command": "/usr/bin/ccache cc -Iva/libva.so.2.2201.0.p -Iva -I../va -I. -I.. -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -O2 -g -DHAVE_SECURE_GETENV -fPIC '-DSYSCONFDIR=\"/opt/cix-libva/etc\"' '-DVA_DRIVERS_PATH=\"/opt/cix-libva/lib/aarch64-linux-gnu/dri\"' -MD -MQ va/libva.so.2.2201.0.p/va_str.c.o -MF va/libva.so.2.2201.0.p/va_str.c.o.d -o va/libva.so.2.2201.0.p/va_str.c.o -c ../va/va_str.c",
+    "file": "../va/va_str.c",
+    "output": "va/libva.so.2.2201.0.p/va_str.c.o"
+  },
+  {
+    "directory": "/home/olivetrees/git/cix_libva/build",
+    "command": "/usr/bin/ccache cc -Iva/libva.so.2.2201.0.p -Iva -I../va -I. -I.. -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -O2 -g -DHAVE_SECURE_GETENV -fPIC '-DSYSCONFDIR=\"/opt/cix-libva/etc\"' '-DVA_DRIVERS_PATH=\"/opt/cix-libva/lib/aarch64-linux-gnu/dri\"' -MD -MQ va/libva.so.2.2201.0.p/va_trace.c.o -MF va/libva.so.2.2201.0.p/va_trace.c.o.d -o va/libva.so.2.2201.0.p/va_trace.c.o -c ../va/va_trace.c",
+    "file": "../va/va_trace.c",
+    "output": "va/libva.so.2.2201.0.p/va_trace.c.o"
+  },
+  {
+    "directory": "/home/olivetrees/git/cix_libva/build",
+    "command": "/usr/bin/ccache cc -Iva/libva-drm.so.2.2201.0.p -Iva -I../va -I. -I.. -I/usr/include/libdrm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -O2 -g -DHAVE_SECURE_GETENV -fPIC -MD -MQ va/libva-drm.so.2.2201.0.p/drm_va_drm.c.o -MF va/libva-drm.so.2.2201.0.p/drm_va_drm.c.o.d -o va/libva-drm.so.2.2201.0.p/drm_va_drm.c.o -c ../va/drm/va_drm.c",
+    "file": "../va/drm/va_drm.c",
+    "output": "va/libva-drm.so.2.2201.0.p/drm_va_drm.c.o"
+  },
+  {
+    "directory": "/home/olivetrees/git/cix_libva/build",
+    "command": "/usr/bin/ccache cc -Iva/libva-drm.so.2.2201.0.p -Iva -I../va -I. -I.. -I/usr/include/libdrm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -O2 -g -DHAVE_SECURE_GETENV -fPIC -MD -MQ va/libva-drm.so.2.2201.0.p/drm_va_drm_auth.c.o -MF va/libva-drm.so.2.2201.0.p/drm_va_drm_auth.c.o.d -o va/libva-drm.so.2.2201.0.p/drm_va_drm_auth.c.o -c ../va/drm/va_drm_auth.c",
+    "file": "../va/drm/va_drm_auth.c",
+    "output": "va/libva-drm.so.2.2201.0.p/drm_va_drm_auth.c.o"
+  },
+  {
+    "directory": "/home/olivetrees/git/cix_libva/build",
+    "command": "/usr/bin/ccache cc -Iva/libva-drm.so.2.2201.0.p -Iva -I../va -I. -I.. -I/usr/include/libdrm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -O2 -g -DHAVE_SECURE_GETENV -fPIC -MD -MQ va/libva-drm.so.2.2201.0.p/drm_va_drm_utils.c.o -MF va/libva-drm.so.2.2201.0.p/drm_va_drm_utils.c.o.d -o va/libva-drm.so.2.2201.0.p/drm_va_drm_utils.c.o -c ../va/drm/va_drm_utils.c",
+    "file": "../va/drm/va_drm_utils.c",
+    "output": "va/libva-drm.so.2.2201.0.p/drm_va_drm_utils.c.o"
+  },
+  {
+    "directory": "/home/olivetrees/git/cix_libva/build",
+    "command": "/usr/bin/ccache cc -Iva/libva-wayland.so.2.2201.0.p -Iva -I../va -I. -I.. -I/usr/include/libdrm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -O2 -g -DHAVE_SECURE_GETENV -fPIC -MD -MQ va/libva-wayland.so.2.2201.0.p/meson-generated_.._wayland-drm-client-protocol.c.o -MF va/libva-wayland.so.2.2201.0.p/meson-generated_.._wayland-drm-client-protocol.c.o.d -o va/libva-wayland.so.2.2201.0.p/meson-generated_.._wayland-drm-client-protocol.c.o -c va/wayland-drm-client-protocol.c",
+    "file": "va/wayland-drm-client-protocol.c",
+    "output": "va/libva-wayland.so.2.2201.0.p/meson-generated_.._wayland-drm-client-protocol.c.o"
+  },
+  {
+    "directory": "/home/olivetrees/git/cix_libva/build",
+    "command": "/usr/bin/ccache cc -Iva/libva-wayland.so.2.2201.0.p -Iva -I../va -I. -I.. -I/usr/include/libdrm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -O2 -g -DHAVE_SECURE_GETENV -fPIC -MD -MQ va/libva-wayland.so.2.2201.0.p/meson-generated_.._linux-dmabuf-v1-client-protocol.c.o -MF va/libva-wayland.so.2.2201.0.p/meson-generated_.._linux-dmabuf-v1-client-protocol.c.o.d -o va/libva-wayland.so.2.2201.0.p/meson-generated_.._linux-dmabuf-v1-client-protocol.c.o -c va/linux-dmabuf-v1-client-protocol.c",
+    "file": "va/linux-dmabuf-v1-client-protocol.c",
+    "output": "va/libva-wayland.so.2.2201.0.p/meson-generated_.._linux-dmabuf-v1-client-protocol.c.o"
+  },
+  {
+    "directory": "/home/olivetrees/git/cix_libva/build",
+    "command": "/usr/bin/ccache cc -Iva/libva-wayland.so.2.2201.0.p -Iva -I../va -I. -I.. -I/usr/include/libdrm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -O2 -g -DHAVE_SECURE_GETENV -fPIC -MD -MQ va/libva-wayland.so.2.2201.0.p/wayland_va_wayland.c.o -MF va/libva-wayland.so.2.2201.0.p/wayland_va_wayland.c.o.d -o va/libva-wayland.so.2.2201.0.p/wayland_va_wayland.c.o -c ../va/wayland/va_wayland.c",
+    "file": "../va/wayland/va_wayland.c",
+    "output": "va/libva-wayland.so.2.2201.0.p/wayland_va_wayland.c.o"
+  },
+  {
+    "directory": "/home/olivetrees/git/cix_libva/build",
+    "command": "/usr/bin/ccache cc -Iva/libva-wayland.so.2.2201.0.p -Iva -I../va -I. -I.. -I/usr/include/libdrm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -O2 -g -DHAVE_SECURE_GETENV -fPIC -MD -MQ va/libva-wayland.so.2.2201.0.p/wayland_va_wayland_linux_dmabuf.c.o -MF va/libva-wayland.so.2.2201.0.p/wayland_va_wayland_linux_dmabuf.c.o.d -o va/libva-wayland.so.2.2201.0.p/wayland_va_wayland_linux_dmabuf.c.o -c ../va/wayland/va_wayland_linux_dmabuf.c",
+    "file": "../va/wayland/va_wayland_linux_dmabuf.c",
+    "output": "va/libva-wayland.so.2.2201.0.p/wayland_va_wayland_linux_dmabuf.c.o"
+  },
+  {
+    "directory": "/home/olivetrees/git/cix_libva/build",
+    "command": "/usr/bin/ccache cc -Iva/libva-wayland.so.2.2201.0.p -Iva -I../va -I. -I.. -I/usr/include/libdrm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -O2 -g -DHAVE_SECURE_GETENV -fPIC -MD -MQ va/libva-wayland.so.2.2201.0.p/wayland_va_wayland_drm.c.o -MF va/libva-wayland.so.2.2201.0.p/wayland_va_wayland_drm.c.o.d -o va/libva-wayland.so.2.2201.0.p/wayland_va_wayland_drm.c.o -c ../va/wayland/va_wayland_drm.c",
+    "file": "../va/wayland/va_wayland_drm.c",
+    "output": "va/libva-wayland.so.2.2201.0.p/wayland_va_wayland_drm.c.o"
+  },
+  {
+    "directory": "/home/olivetrees/git/cix_libva/build",
+    "command": "/usr/bin/ccache cc -Iva/libva-wayland.so.2.2201.0.p -Iva -I../va -I. -I.. -I/usr/include/libdrm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -O2 -g -DHAVE_SECURE_GETENV -fPIC -MD -MQ va/libva-wayland.so.2.2201.0.p/wayland_va_wayland_emgd.c.o -MF va/libva-wayland.so.2.2201.0.p/wayland_va_wayland_emgd.c.o.d -o va/libva-wayland.so.2.2201.0.p/wayland_va_wayland_emgd.c.o -c ../va/wayland/va_wayland_emgd.c",
+    "file": "../va/wayland/va_wayland_emgd.c",
+    "output": "va/libva-wayland.so.2.2201.0.p/wayland_va_wayland_emgd.c.o"
+  },
+  {
+    "directory": "/home/olivetrees/git/cix_libva/build",
+    "command": "/usr/bin/ccache cc -Iva/libva-wayland.so.2.2201.0.p -Iva -I../va -I. -I.. -I/usr/include/libdrm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -O2 -g -DHAVE_SECURE_GETENV -fPIC -MD -MQ va/libva-wayland.so.2.2201.0.p/drm_va_drm_utils.c.o -MF va/libva-wayland.so.2.2201.0.p/drm_va_drm_utils.c.o.d -o va/libva-wayland.so.2.2201.0.p/drm_va_drm_utils.c.o -c ../va/drm/va_drm_utils.c",
+    "file": "../va/drm/va_drm_utils.c",
+    "output": "va/libva-wayland.so.2.2201.0.p/drm_va_drm_utils.c.o"
+  }
+]

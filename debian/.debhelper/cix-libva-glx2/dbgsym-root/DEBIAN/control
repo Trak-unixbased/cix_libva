@@ -1,0 +1,14 @@
+Package: cix-libva-glx2-dbgsym
+Package-Type: ddeb
+Source: libva
+Version: 2.22.0-3
+Auto-Built-Package: debug-symbols
+Architecture: arm64
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 67
+Depends: cix-libva-glx2 (= 2.22.0-3)
+Section: debug
+Priority: optional
+Multi-Arch: same
+Description: debug symbols for cix-libva-glx2
+Build-Ids: 96f0a9edc38cfb92c0859786a40ffd25dfbf3d82
