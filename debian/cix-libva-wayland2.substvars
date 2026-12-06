@@ -1,3 +1,3 @@
-shlibs:Depends=libc6 (>= 2.33), libdrm2 (>= 2.4.75), libva2 (>= 2.22.0), libva2 (<< 2.22.0.1), libwayland-client0 (>= 1.20.0)
+shlibs:Depends=libc6 (>= 2.33), libdrm2 (>= 2.4.75), libva2 (>= 2.22.1), libva2 (<< 2.22.1.1), libwayland-client0 (>= 1.20.0)
 misc:Depends=
 misc:Pre-Depends=

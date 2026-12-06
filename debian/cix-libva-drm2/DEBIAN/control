@@ -1,6 +1,6 @@
 Package: cix-libva-drm2
 Source: libva
-Version: 2.22.0-3
+Version: 2.22.1-2
 Architecture: arm64
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Installed-Size: 95

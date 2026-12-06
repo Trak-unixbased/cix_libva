@@ -43,6 +43,6 @@ cc7a10c519d472eb58e40f598a182979  usr/share/cix/lib/pkgconfig/libva-wayland.pc
 f385986a47dbf1a53060b8a56e8fddc7  usr/share/cix/lib/pkgconfig/libva-x11.pc
 c4da34bc5e5252068dd9cf92c9ad6b4a  usr/share/cix/lib/pkgconfig/libva.pc
 0e752420c0d3a015722ec794ad70df61  usr/share/doc/cix-libva-dev/README.Debian
-855a67967ac9c7382abc799f1f518c42  usr/share/doc/cix-libva-dev/changelog.Debian.gz
+fd5487bcb7df694d0842207b7f8e41cb  usr/share/doc/cix-libva-dev/changelog.Debian.gz
 5a43f0b3fce88c5c32cc3d0bbd3f4b80  usr/share/doc/cix-libva-dev/changelog.gz
 4826908ca6670d11395f67ff315f4ed9  usr/share/doc/cix-libva-dev/copyright

@@ -1,14 +1,14 @@
 Package: cix-libva-wayland2-dbgsym
 Package-Type: ddeb
 Source: libva
-Version: 2.22.0-3
+Version: 2.22.1-2
 Auto-Built-Package: debug-symbols
 Architecture: arm64
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Installed-Size: 70
-Depends: cix-libva-wayland2 (= 2.22.0-3)
+Depends: cix-libva-wayland2 (= 2.22.1-2)
 Section: debug
 Priority: optional
 Multi-Arch: same
 Description: debug symbols for cix-libva-wayland2
-Build-Ids: 928dd03990f778103f069049f7743fc3fa06725f
+Build-Ids: 6ae7183b4a108bcda4149be98177dee61616fe00
